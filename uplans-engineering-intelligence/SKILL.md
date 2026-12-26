@@ -1,6 +1,6 @@
 ---
 name: uplans-engineering-intelligence
-description: Use when answering a question about Swiss road and infrastructure norms (ASTRA and others released by Uplans) through the Uplans Engineering Intelligence MCP server - finding what a norm says, looking up catalogue codes, terms or rules, checking a designation, and citing the exact norm, edition, revision and page.
+description: Use when answering a question about Swiss road and infrastructure norms released by Uplans through the Uplans Engineering Intelligence MCP server - finding what a norm says, looking up catalogue codes, terms or rules, checking a designation, and citing the exact norm, edition, revision and page.
 ---
 
 # Uplans Engineering Intelligence
