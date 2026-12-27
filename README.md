@@ -12,11 +12,15 @@ The skills hold instructions only: no code, no norm text, no credentials.
 
 ## Use
 
-- **Claude:** if the Uplans connector is added, Claude gets the skill from the server itself. Otherwise download the folder as a ZIP and upload it under Plugins › Add › Upload plugin.
+- **Claude:** if the Uplans connector is added, Claude gets the skill from the server itself. Otherwise download the folder as a ZIP and add it as a skill in Claude.
 - **Claude Code:** copy the folder to `~/.claude/skills/` or to `.claude/skills/` in a project.
 - **Other tools:** copy the folder to the skills directory the tool reads (for example `~/.codex/skills/` or `.github/skills/`).
 
 The skill needs access to the MCP server at `https://mcp.uplans.one/mcp`. The service is private and needs an account; access is not open to the public.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The licence covers the text of the skills in this repository only, not the Uplans service and not the content of any norm.
 
 ## Source
 
