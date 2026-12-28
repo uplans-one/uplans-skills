@@ -21,8 +21,9 @@ Address: `https://mcp.uplans.one/mcp`. Sign-in is OAuth with your Uplans account
 | Claude (claude.ai, desktop, mobile) | Settings, Connectors, add custom connector, advanced settings | `2c1pd68pmt0aka4usq484ulslv` |
 | ChatGPT | Settings, Connectors (developer mode), new connector, OAuth | `7thojk5qgh0heuvc6fvv43uf6a` |
 | Grok (grok.com) | Connectors, New Connector, Custom; token method "none (PKCE only)" | `220thggtobbteca5c99gijftuf` |
+| Claude Code | `claude mcp add --transport http --client-id 7d5o2uoehmthq6kc6uffuldn3a --callback-port 8765 uplans https://mcp.uplans.one/mcp`, then `/mcp` to sign in | `7d5o2uoehmthq6kc6uffuldn3a` |
 
-Leave the client secret empty and let the assistant read the sign-in addresses from the server. After a new version of the service, refresh the connection so that the assistant sees new tools. Command-line tools (Claude Code, Codex, Grok Build) and Microsoft Copilot Studio need their own sign-in clients, which are being added.
+Leave the client secret empty and let the assistant read the sign-in addresses from the server. After a new version of the service, refresh the connection so that the assistant sees new tools. Codex, Grok Build and Microsoft Copilot Studio need their own sign-in clients, which are being added.
 
 ## Plugin
 
