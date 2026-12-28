@@ -6,17 +6,30 @@ Agent skills for the services of [uplans.one](https://uplans.one), in the open [
 
 | Skill | What it is for |
 | --- | --- |
-| [`uplans-engineering-intelligence`](uplans-engineering-intelligence/SKILL.md) | Using the Uplans Engineering Intelligence MCP server: finding what a released norm says, looking up catalogue codes, terms and rules, checking a designation, and citing the exact norm, edition, revision and page. Never a compliance verdict. |
+| [`uplans-engineering-intelligence`](skills/uplans-engineering-intelligence/SKILL.md) | Using the Uplans Engineering Intelligence MCP server: finding what a released norm says, looking up catalogue codes, terms and rules, checking a designation, and citing the exact norm, edition, revision and page. Never a compliance verdict. |
 
 The skills hold instructions only: no code, no norm text, no credentials.
 
-## Use
+## Connect the service
 
-- **Claude:** if the Uplans connector is added, Claude gets the skill from the server itself. Otherwise download the folder as a ZIP and add it as a skill in Claude.
-- **Claude Code:** copy the folder to `~/.claude/skills/` or to `.claude/skills/` in a project.
-- **Other tools:** copy the folder to the skills directory the tool reads (for example `~/.codex/skills/` or `.github/skills/`).
+The service is at version 1.0.0. Access is on request at info@uplans.one; there is no self-registration. It is in a public validation phase, free of charge. Terms of use: https://uplans.one/nutzungsbedingungen/. The service is listed in the official MCP Registry as `one.uplans/engineering-intelligence`.
 
-The skill needs access to the MCP server at `https://mcp.uplans.one/mcp`. The service is at version 1.0.0. Access is on request at info@uplans.one; there is no self-registration. It is in a public validation phase, free of charge. Terms of use: https://uplans.one/nutzungsbedingungen/. The service is listed in the official MCP Registry as `one.uplans/engineering-intelligence`.
+Address: `https://mcp.uplans.one/mcp`. Sign-in is OAuth with your Uplans account, PKCE, no client secret. Each assistant has its own client ID:
+
+| Assistant | Where | Client ID |
+| --- | --- | --- |
+| Claude (claude.ai, desktop, mobile) | Settings, Connectors, add custom connector, advanced settings | `2c1pd68pmt0aka4usq484ulslv` |
+| ChatGPT | Settings, Connectors (developer mode), new connector, OAuth | `7thojk5qgh0heuvc6fvv43uf6a` |
+| Grok (grok.com) | Connectors, New Connector, Custom; token method "none (PKCE only)" | `220thggtobbteca5c99gijftuf` |
+
+Leave the client secret empty and let the assistant read the sign-in addresses from the server. After a new version of the service, refresh the connection so that the assistant sees new tools. Command-line tools (Claude Code, Codex, Grok Build) and Microsoft Copilot Studio need their own sign-in clients, which are being added.
+
+## Plugin
+
+This repository is also a plugin for Claude Code, Codex and Grok Build: the skill in `skills/` and the server in `.mcp.json`, with manifests in `.claude-plugin/` and `.codex-plugin/`. It holds no key.
+
+- **Claude Code:** `/plugin marketplace add uplans-one/uplans-skills`, then `/plugin install uplans@uplans`.
+- **Skill only:** copy `skills/uplans-engineering-intelligence/` to the skills directory your tool reads (for example `~/.claude/skills/`, `~/.codex/skills/` or `.github/skills/`). In Claude, if the connector is added, the skill comes from the server itself.
 
 ## Licence
 

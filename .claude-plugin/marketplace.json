@@ -1,0 +1,14 @@
+{
+  "name": "uplans",
+  "owner": { "name": "uplans.one", "url": "https://uplans.one" },
+  "plugins": [
+    {
+      "name": "uplans",
+      "source": "./",
+      "description": "Uplans Engineering Intelligence: released Swiss road and infrastructure norms with exact citations. Access on request.",
+      "version": "1.0.0",
+      "homepage": "https://uplans.one",
+      "license": "MIT"
+    }
+  ]
+}
