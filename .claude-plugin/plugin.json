@@ -1,0 +1,12 @@
+{
+  "name": "uplans",
+  "version": "1.0.0",
+  "description": "Cite released Swiss road and infrastructure norms through the Uplans Engineering Intelligence MCP server: search, catalogue codes, terms, rules and designation checks, each with norm, edition, revision and page. Access on request.",
+  "author": { "name": "uplans.one", "url": "https://uplans.one" },
+  "homepage": "https://uplans.one",
+  "repository": "https://github.com/uplans-one/uplans-skills",
+  "license": "MIT",
+  "keywords": ["mcp", "norms", "standards", "infrastructure", "roads", "switzerland", "engineering"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

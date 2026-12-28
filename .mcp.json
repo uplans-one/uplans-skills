@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "uplans": {
+      "type": "http",
+      "url": "https://mcp.uplans.one/mcp",
+      "oauth": {
+        "clientId": "7d5o2uoehmthq6kc6uffuldn3a",
+        "callbackPort": 8765
+      }
+    }
+  }
+}
