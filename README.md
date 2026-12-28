@@ -23,13 +23,14 @@ Address: `https://mcp.uplans.one/mcp`. Sign-in is OAuth with your Uplans account
 | Grok (grok.com) | Connectors, New Connector, Custom; token method "none (PKCE only)" | `220thggtobbteca5c99gijftuf` |
 | Claude Code | `claude mcp add --transport http --client-id 7d5o2uoehmthq6kc6uffuldn3a --callback-port 8765 uplans https://mcp.uplans.one/mcp`, then `/mcp` to sign in | `7d5o2uoehmthq6kc6uffuldn3a` |
 
-Leave the client secret empty and let the assistant read the sign-in addresses from the server. After a new version of the service, refresh the connection so that the assistant sees new tools. Codex, Grok Build and Microsoft Copilot Studio need their own sign-in clients, which are being added.
+Leave the client secret empty and let the assistant read the sign-in addresses from the server. Claude Code needs its command line first, see https://code.claude.com/docs/en/setup; open a new terminal window after installing it. After a new version of the service, refresh the connection so that the assistant sees new tools. Codex, Grok Build and Microsoft Copilot Studio need their own sign-in clients, which are being added.
 
 ## Plugin
 
 This repository is also a plugin for Claude Code, Codex and Grok Build: the skill in `skills/` and the server in `.mcp.json`, with manifests in `.claude-plugin/` and `.codex-plugin/`. It holds no key.
 
-- **Claude Code:** `/plugin marketplace add uplans-one/uplans-skills`, then `/plugin install uplans@uplans`.
+- **Claude Code:** `/plugin marketplace add uplans-one/uplans-skills`, then `/plugin install uplans@uplans`. Then `/mcp` to sign in.
+- **Codex and Grok Build:** only the skill works for now; their sign-in clients for the server are still to come.
 - **Skill only:** copy `skills/uplans-engineering-intelligence/` to the skills directory your tool reads (for example `~/.claude/skills/`, `~/.codex/skills/` or `.github/skills/`). In Claude, if the connector is added, the skill comes from the server itself.
 
 ## Licence
