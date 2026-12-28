@@ -1,0 +1,32 @@
+{
+  "identifier": "uplans-engineering-intelligence",
+  "name": "Uplans Engineering Intelligence",
+  "version": "1.0.1",
+  "description": "Cite released Swiss road and infrastructure norms: search all released norms in one call, look up catalogue codes, approved terms and rules, and check the notation of a designation. Every answer names the exact norm, edition, revision and page. Results are retrieval, never a compliance verdict. Remote server, read-only, OAuth sign-in; access on request at info@uplans.one.",
+  "author": "Uplans",
+  "authorUrl": "https://uplans.one",
+  "homepage": "https://github.com/uplans-one/uplans-skills",
+  "icon": "https://raw.githubusercontent.com/uplans-one/uplans-skills/main/assets/app-icon.svg",
+  "category": "science-education",
+  "tags": ["norms", "standards", "switzerland", "roads", "infrastructure", "engineering", "read-only"],
+  "cloudEndpoint": "https://mcp.uplans.one/mcp",
+  "deploymentOptions": [
+    {
+      "installationMethod": "http",
+      "isRecommended": true,
+      "description": "Remote server (Streamable HTTP). Sign in with OAuth 2.1 and PKCE; an Uplans account is given on request at info@uplans.one.",
+      "connection": {
+        "type": "http",
+        "url": "https://mcp.uplans.one/mcp"
+      },
+      "oauth": {
+        "type": "public",
+        "pkce": "S256",
+        "dynamicClientRegistration": false,
+        "protectedResourceMetadataUrl": "https://mcp.uplans.one/.well-known/oauth-protected-resource",
+        "authorizationServerMetadataUrl": "https://mcp.uplans.one/.well-known/oauth-authorization-server",
+        "scopes": ["https://mcp.uplans.one/mcp/read"]
+      }
+    }
+  ]
+}
