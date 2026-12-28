@@ -12,7 +12,7 @@ The skills hold instructions only: no code, no norm text, no credentials.
 
 ## Connect the service
 
-The service is at version 1.0.0. Access is on request at info@uplans.one; there is no self-registration. It is in a public validation phase, free of charge. Terms of use: https://uplans.one/nutzungsbedingungen/. The service is listed in the official MCP Registry as `one.uplans/engineering-intelligence`.
+The service is at version 1.0.1. Access is on request at info@uplans.one; there is no self-registration. It is in a public validation phase, free of charge. Terms of use: https://uplans.one/nutzungsbedingungen/. The service is listed in the official MCP Registry as `one.uplans/engineering-intelligence`.
 
 Address: `https://mcp.uplans.one/mcp`. Sign-in is OAuth with your Uplans account, PKCE, no client secret. Each assistant has its own client ID:
 
@@ -22,8 +22,9 @@ Address: `https://mcp.uplans.one/mcp`. Sign-in is OAuth with your Uplans account
 | ChatGPT | Settings, Connectors (developer mode), new connector, OAuth | `7thojk5qgh0heuvc6fvv43uf6a` |
 | Grok (grok.com) | Connectors, New Connector, Custom; token method "none (PKCE only)" | `220thggtobbteca5c99gijftuf` |
 | Claude Code | `claude mcp add --transport http --client-id 7d5o2uoehmthq6kc6uffuldn3a --callback-port 8765 uplans https://mcp.uplans.one/mcp`, then `/mcp` to sign in | `7d5o2uoehmthq6kc6uffuldn3a` |
+| Google Antigravity | `mcp_config.json`: a remote server with the address above and this client ID; sign in when Antigravity asks | `4tf0qiqp95l9qdrsaoqn9sulih` |
 
-Leave the client secret empty and let the assistant read the sign-in addresses from the server. Claude Code needs its command line first, see https://code.claude.com/docs/en/setup; open a new terminal window after installing it. After a new version of the service, refresh the connection so that the assistant sees new tools. Codex, Grok Build and Microsoft Copilot Studio need their own sign-in clients, which are being added.
+Leave the client secret empty and let the assistant read the sign-in addresses from the server. Claude Code needs its command line first, see https://code.claude.com/docs/en/setup; open a new terminal window after installing it. After a new version of the service, refresh the connection so that the assistant sees new tools. Antigravity's model needs a Google Cloud project ID with the Agent Platform API enabled, or a Gemini API key; the Uplans service needs neither. Codex needs its own sign-in client, which is being added.
 
 ## Plugin
 
