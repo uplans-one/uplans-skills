@@ -16,7 +16,7 @@ The skills hold instructions only: no code, no norm text, no credentials.
 - **Claude Code:** copy the folder to `~/.claude/skills/` or to `.claude/skills/` in a project.
 - **Other tools:** copy the folder to the skills directory the tool reads (for example `~/.codex/skills/` or `.github/skills/`).
 
-The skill needs access to the MCP server at `https://mcp.uplans.one/mcp`. The service is private and needs an account; access is not open to the public.
+The skill needs access to the MCP server at `https://mcp.uplans.one/mcp`. The service is at version 1.0.0. Access is on request at info@uplans.one; there is no self-registration. It is in a public validation phase, free of charge. Terms of use: https://uplans.one/nutzungsbedingungen/. The service is not listed in any registry.
 
 ## Licence
 
