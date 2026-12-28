@@ -23,8 +23,10 @@ Address: `https://mcp.uplans.one/mcp`. Sign-in is OAuth with your Uplans account
 | Grok (grok.com) | Connectors, New Connector, Custom; token method "none (PKCE only)" | `220thggtobbteca5c99gijftuf` |
 | Claude Code | `claude mcp add --transport http --client-id 7d5o2uoehmthq6kc6uffuldn3a --callback-port 8765 uplans https://mcp.uplans.one/mcp`, then `/mcp` to sign in | `7d5o2uoehmthq6kc6uffuldn3a` |
 | Google Antigravity | `mcp_config.json`: a remote server with the address above and this client ID; sign in when Antigravity asks | `4tf0qiqp95l9qdrsaoqn9sulih` |
+| VS Code (GitHub Copilot, agent mode) | Command palette: "MCP: Add Server…", HTTP, the address above, user configuration; at Start, enter this client ID and leave the secret empty | `5ctrdtefrqifhg5gr9ald0jp8` |
+| Grok Build | Add the server with the address above, the client ID of Claude Code and the callback `http://localhost:8787/callback` | `7d5o2uoehmthq6kc6uffuldn3a` |
 
-Leave the client secret empty and let the assistant read the sign-in addresses from the server. Claude Code needs its command line first, see https://code.claude.com/docs/en/setup; open a new terminal window after installing it. After a new version of the service, refresh the connection so that the assistant sees new tools. Antigravity's model needs a Google Cloud project ID with the Agent Platform API enabled, or a Gemini API key; the Uplans service needs neither. Codex needs its own sign-in client, which is being added.
+Leave the client secret empty and let the assistant read the sign-in addresses from the server. Claude Code needs its command line first, see https://code.claude.com/docs/en/setup; open a new terminal window after installing it. After a new version of the service, refresh the connection so that the assistant sees new tools. Antigravity's model needs a Google Cloud project ID with the Agent Platform API enabled, or a Gemini API key; the Uplans service needs neither. VS Code signs in through `https://vscode.dev/redirect`; if the browser shows `redirect_mismatch`, close it and let VS Code try the other way. Codex needs its own sign-in client, which is being added.
 
 ## Plugin
 
